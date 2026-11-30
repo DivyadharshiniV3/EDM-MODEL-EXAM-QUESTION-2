@@ -1,8 +1,5 @@
 # EDM-MODEL-EXAM-QUESTION-2
 
-## DATE:
-
-
 ## AIM
 
 To sketch the given drawing with dimensions using Fusion 360 tool.
